@@ -1,7 +1,7 @@
 import telebot
 
 bot = telebot.TeleBot(
-    '9223038910:AAGLhVh5RbSUcSW9Jn8ZK59FcTkpegK39_Y'
+    '9223038910:AAGLhVh5RbSuCSW9jn8ZKS9FcTkpegK39_Y'
 )
 
 
