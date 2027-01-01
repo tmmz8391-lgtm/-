@@ -8,14 +8,6 @@ bot = telebot.TeleBot(
 @bot.message_handler(commands=['start'])
 def send_welcome(message):
   bot.send_message(message.chat.id, 'أهلا والله')
-
-
-while True:
-  try:
-    bot.infinity_polling(none_stop=True)
-  except Exception as e:
-    time.sleep(5)
-
 import os
 import threading
 from aiohttp import web
@@ -31,3 +23,11 @@ def run_server():
     web.run_app(app, host='0.0.0.0', port=port)
 
 threading.Thread(target=run_server, daemon=True).start()
+
+
+while True:
+  try:
+    bot.infinity_polling(none_stop=True)
+  except Exception as e:
+    time.sleep(5)
+
